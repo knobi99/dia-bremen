@@ -1,0 +1,17 @@
+{{- $teil := int (.Get "teil") -}}
+{{- $iphone := eq (.Get "geraet") "iphone" -}}
+{{- $teile := hugo.Data.serie_speicher_voll -}}
+{{- $cur := index $teile (sub $teil 1) -}}
+<p class="serie-umschalter">Ihr Handy:
+{{ if $iphone }}<a href="{{ $cur.url }}">🤖 Android</a> <strong aria-current="page">🍎 iPhone</strong>{{ else }}<strong aria-current="page">🤖 Android</strong> <a href="{{ $cur.url_iphone }}">🍎 iPhone</a>{{ end }}
+</p>
+<nav class="serie-nav" aria-label="Serie Speicher voll">
+<p class="serie-nav-titel">🧹 Serie „Speicher voll?“ – Teil {{ $teil }} von {{ len $teile }}</p>
+<ol>
+{{- range $i, $t := $teile }}
+{{- $u := cond $iphone $t.url_iphone $t.url }}
+<li>{{ if eq (add $i 1) $teil }}<strong aria-current="page">{{ $t.titel }}</strong>{{ else if $t.live }}<a href="{{ $u }}">{{ $t.titel }}</a>{{ else }}{{ $t.titel }} (folgt){{ end }}</li>
+{{- end }}
+</ol>
+</nav>
+<p class="serie-geraetehinweis">{{ if $iphone }}Die Menüs können je nach iOS-Version etwas anders heißen. Unsere Bilder zeigen ein iPhone.{{ else }}Die Menüs heißen je nach Handy-Hersteller etwas anders. Unsere Bilder zeigen ein Samsung-Handy.{{ end }}</p>

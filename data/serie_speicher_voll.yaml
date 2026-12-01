@@ -1,0 +1,26 @@
+# Tipp-Serie "Speicher voll?" – Reihenfolge, Titel und Links
+# Freischalten: live: true setzen UND in content/speicher-voll-(iphone-)teilN.md "draft: true" entfernen
+- titel: "Was frisst meinen Speicher?"
+  url: "/tipps/speicher-voll-teil1.html"
+  url_iphone: "/tipps/speicher-voll-iphone-teil1.html"
+  dauer: "ca. 5 Minuten"
+  intro: "Ihr Handy meldet „Speicher voll“? Wir schauen zuerst nach, was so viel Platz braucht. Dabei löschen wir noch nichts."
+  live: true
+- titel: "WhatsApp entrümpeln"
+  url: "/tipps/speicher-voll-teil2.html"
+  url_iphone: "/tipps/speicher-voll-iphone-teil2.html"
+  dauer: "ca. 10–15 Minuten"
+  intro: "WhatsApp ist oft der größte Platzfresser. Mit dem eigenen Werkzeug räumen Sie Videos und Bilder auf. Ihre Chats bleiben dabei erhalten."
+  live: false
+- titel: "Fotos sicher auslagern"
+  url: "/tipps/speicher-voll-teil3.html"
+  url_iphone: "/tipps/speicher-voll-iphone-teil3.html"
+  dauer: "ca. 15 Minuten plus Wartezeit"
+  intro: "Erst sichern, dann Platz freigeben: So bringen Sie Ihre Fotos mit Google Fotos in Sicherheit, ohne dass eines verloren geht."
+  live: false
+- titel: "Apps, Cache und Downloads aufräumen"
+  url: "/tipps/speicher-voll-teil4.html"
+  url_iphone: "/tipps/speicher-voll-iphone-teil4.html"
+  dauer: "ca. 15 Minuten"
+  intro: "Ungenutzte Apps, der Zwischenspeicher und alte Downloads: Zum Abschluss der Serie wird Ihr Handy richtig aufgeräumt."
+  live: false

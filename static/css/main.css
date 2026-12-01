@@ -1166,3 +1166,74 @@ p.kontakt-box-hauptinfo { margin: 0 0 14px; }
     .tipp-card { padding: 20px 16px; }
     .tipp-schritte-gross { padding-left: 1.3em; }
 }
+
+/* ===== TIPP-SERIE "SPEICHER VOLL?" ===== */
+.serie-nav {
+    background: #e8f0fb;
+    border: 2px solid var(--hauptblau);
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin: 0 0 20px;
+    font-size: 19px;
+}
+.serie-nav-titel { font-weight: 700; color: var(--hauptblau); margin: 0 0 10px; }
+.serie-nav ol { margin: 0; padding-left: 1.4em; }
+.serie-nav li { margin-bottom: 6px; }
+.serie-geraetehinweis {
+    font-size: 18px;
+    color: #444;
+    margin: 0 0 24px;
+}
+.serie-bild { margin: 24px auto; text-align: center; }
+.tipp-card .serie-bild img {
+    display: block;
+    width: 100%;
+    max-width: 360px;
+    height: auto;
+    margin: 0 auto;
+}
+.bild-platzhalter {
+    max-width: 360px;
+    margin: 0 auto;
+    background: #e3e3e3;
+    color: #555;
+    border: 2px dashed #aaa;
+    border-radius: 8px;
+    padding: 70px 16px;
+    font-size: 18px;
+    text-align: center;
+}
+.tipp-hilfe--gross { font-size: 22px; padding: 24px; }
+.tipp-hinweis--rot { border-left-color: #c0392b; background: #fdecea; }
+.tipp-kasten {
+    background: #f3f7ee;
+    border-left: 6px solid #5a8f29;
+    border-radius: 6px;
+    padding: 18px 20px;
+    margin: 0 0 24px;
+    font-size: 20px;
+}
+.tipp-kasten h4 { margin-top: 0 !important; }
+.tipp-kasten ul { margin-bottom: 0; }
+.serie-buttons { display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; margin: 30px 0 0; }
+.tipp-schritte-gross ol, .tipp-schritte-gross .serie-bild { margin-top: 16px; }
+.tipps-ausfuehrlich { max-width: 900px; margin: 0 auto 40px; padding: 0 16px; }
+.tipp-card .btn { display: inline-block; text-decoration: none; }
+@media (max-width: 600px) {
+    .serie-buttons .btn { width: 100%; text-align: center; }
+}
+.serie-umschalter { font-size: 20px; margin: 0 0 14px; }
+.serie-umschalter a, .serie-umschalter strong {
+    display: inline-block;
+    padding: 8px 18px;
+    margin: 0 6px 6px 0;
+    border-radius: 24px;
+    border: 2px solid var(--hauptblau);
+    text-decoration: none;
+}
+.serie-umschalter strong { background: var(--hauptblau); color: white; }
+@media (max-width: 600px) {
+    .tipp-schritte-gross .serie-bild { margin-left: -1.3em; }
+    .tipp-card .serie-bild img, .bild-platzhalter { max-width: 100%; }
+}
+.tipp-card .btn { margin: 0 12px 14px 0; }

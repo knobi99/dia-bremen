@@ -1,0 +1,15 @@
+{{- $teil := int (.Get "teil") -}}
+{{- $iphone := eq (.Get "geraet") "iphone" -}}
+{{- $teile := hugo.Data.serie_speicher_voll -}}
+<div class="tipp-hilfe tipp-hilfe--gross">
+🆘 <strong>Nicht weitergekommen?</strong>
+{{ with .Inner }}{{ . }}{{ else }}Kommen Sie einfach in unsere <a href="/standorte/">Sprechstunde</a>. Wir helfen gerne!{{ end }}
+</div>
+<div class="serie-buttons">
+{{- if gt $teil 1 }}{{ $p := index $teile (sub $teil 2) }}
+<a class="btn btn-secondary" href="{{ cond $iphone $p.url_iphone $p.url }}">← Vorheriger Teil</a>
+{{- end }}
+{{- if lt $teil (len $teile) }}{{ $n := index $teile $teil }}{{ if $n.live }}
+<a class="btn btn-primary" href="{{ cond $iphone $n.url_iphone $n.url }}">Nächster Teil →</a>
+{{- end }}{{ end }}
+</div>

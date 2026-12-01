@@ -13,6 +13,8 @@
         </div>
     </div>
 
+    {{ partial "serie-speicher-voll.html" . }}
+
     <div class="tipps-grid">
         {{ range where .Pages "Draft" false }}
         {{ $img := or .Params.featured_image .Params.image }}

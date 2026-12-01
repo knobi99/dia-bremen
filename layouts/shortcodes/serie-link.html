@@ -1,0 +1,4 @@
+{{- $teil := int (.Get "teil") -}}
+{{- $iphone := eq (.Get "geraet") "iphone" -}}
+{{- $t := index hugo.Data.serie_speicher_voll (sub $teil 1) -}}
+{{- if $t.live -}}<a href="{{ cond $iphone $t.url_iphone $t.url }}">{{ .Inner }}</a>{{- else -}}{{ .Inner }}{{- end -}}

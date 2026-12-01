@@ -1,0 +1,4 @@
+{{- $datei := .Get "datei" -}}
+<figure class="serie-bild">
+<img src="/images/tipps/speicher-voll/{{ $datei }}" alt="{{ .Get "alt" }}" loading="lazy" onerror="var d=document.createElement('div');d.className='bild-platzhalter';d.textContent='📷 Bild folgt: {{ $datei }}';this.replaceWith(d);">
+</figure>

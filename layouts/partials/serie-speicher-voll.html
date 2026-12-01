@@ -1,0 +1,7 @@
+{{- /* Teaser-Karten der Serie "Speicher voll?". Freigeschaltet wird per live: true in data/serie_speicher_voll.yaml */ -}}
+<section class="tipps-ausfuehrlich">
+{{- range $i, $t := hugo.Data.serie_speicher_voll }}{{ if $t.live }}
+<!-- SERIE SPEICHER VOLL: Teil {{ add $i 1 }} -->
+{{ partial "serie-karte.html" (dict "t" $t "n" (add $i 1)) }}
+{{- end }}{{ end }}
+</section>
