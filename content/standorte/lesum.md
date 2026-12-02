@@ -83,14 +83,14 @@ Offener Treff rund um Linux und freie Software, für Anfänger und Erfahrene. Be
 {{< termin
     typ="Workshop"
     name="Digital Dabei in … Lesum"
-    datum="Jeden 1. Freitag im Monat · Auftakt am 6. November 2026"
+    datum="Jeden 1. Freitag im Monat · Nächster Termin: 4. Dezember 2026"
     uhrzeit="Freitags 10:30–12:00 Uhr (90 Minuten)"
     ort="Stadtbibliothek Lesum, Hindenburgstraße 31"
     anmeldung="Anmeldung über die Stadtbibliothek Lesum · max. 15 Personen"
     status="ausgebucht"
     hinweis="Anmeldung: 📞 0421 361-7142 (Stadtbibliothek Lesum). Neue Termine veröffentlichen wir in der Presse, hier auf der Website und auf unserem WhatsApp-Kanal."
 >}}
-Jeden Monat ein anderes Thema, mit kurzem Vortrag, Ausprobieren und Zeit für Fragen. Zum Auftakt geht es um Passwort-Manager: Nie wieder Passwörter vergessen. Der erste Termin war schnell ausgebucht.
+Jeden Monat ein anderes Thema, mit kurzem Vortrag, Ausprobieren und Zeit für Fragen. Am 4. Dezember geht es um die Zeitung digital: Wie lese ich sie online, zum Beispiel am Tablet? Den Termin gestalten wir gemeinsam mit dem WESER-KURIER. Er ist bereits ausgebucht, wie schon der Auftakt zum Thema Passwort-Manager.
 {{< /termin >}}
 
 {{< termin
