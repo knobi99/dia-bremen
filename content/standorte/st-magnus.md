@@ -41,30 +41,7 @@ Im Begegnungszentrum St. Magnus bieten wir zweimal im Monat eine offene Sprechst
 
 ## Wann und wo
 
-{{< termin
-    typ="Sprechstunde"
-    name="Digitale Sprechstunde St. Magnus"
-    datum="Jeden 1. und 3. Donnerstag im Monat"
-    uhrzeit="Donnerstags 15:00–17:00 Uhr"
-    ort="Begegnungszentrum St. Magnus, Unter den Linden 24"
-    anmeldung="Ohne Anmeldung"
-    hinweis="Bringen Sie Ihr eigenes Gerät mit."
->}}
-Individuelle Hilfe bei Problemen mit Smartphone, Tablet oder Computer.
-{{< /termin >}}
-
-{{< termin
-    typ="Kurs"
-    name="Tablet-Kurs für Einsteiger"
-    datum="Seit 29. September 2026 · 10 Termine"
-    uhrzeit="Dienstags 10:00–12:00 Uhr"
-    ort="Begegnungszentrum St. Magnus, Unter den Linden 24"
-    anmeldung="Anmeldung erforderlich"
-    status="ausgebucht"
-    hinweis="Das Android-Tablet bekommen Sie für die Dauer des Kurses kostenlos gestellt."
->}}
-In 10 Terminen lernen Sie Schritt für Schritt den Umgang mit einem Android-Tablet.
-{{< /termin >}}
+{{< termine standort="st-magnus" >}}
 
 ## Was Sie erwartet
 

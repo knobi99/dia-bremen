@@ -41,16 +41,7 @@ Im Bürgerhaus Vegesack gibt es zweimal im Monat einen offenen PC-Treff. Sie mü
 
 ## Wann und wo
 
-{{< termin
-    typ="Sprechstunde"
-    name="PC-Treff Bürgerhaus Vegesack"
-    datum="Jeden 2. und 4. Donnerstag im Monat"
-    uhrzeit="Donnerstags 10:30–12:30 Uhr"
-    ort="Bürgerhaus Vegesack, Kirchheide 49"
-    anmeldung="Ohne Anmeldung"
->}}
-Offener Austausch rund um PC, Tablet und Smartphone – Fragen willkommen, keine Vorkenntnisse nötig.
-{{< /termin >}}
+{{< termine standort="vegesack" >}}
 
 ## Was Sie erwartet
 

@@ -41,30 +41,7 @@ In der SG Marßel treffen wir uns zweimal im Monat zur offenen Sprechstunde – 
 
 ## Wann und wo
 
-{{< termin
-    typ="Sprechstunde"
-    name="Digitale Sprechstunde Marßel"
-    datum="Jeden 2. und 4. Montag im Monat"
-    uhrzeit="Montags 10:00–11:30 Uhr"
-    ort="SG Marßel, Stader Landstraße 100"
-    anmeldung="Ohne Anmeldung"
-    hinweis="Bringen Sie Ihr eigenes Gerät mit."
->}}
-Individuelle Hilfe bei Problemen mit Smartphone, Tablet oder Computer.
-{{< /termin >}}
-
-{{< termin
-    typ="Kurs"
-    name="Tablet-Kurs für Anfänger"
-    datum="Ab 29. September 2026 · 10 Termine"
-    uhrzeit="Dienstags 15:30–17:30 Uhr"
-    ort="SG Marßel, Stader Landstraße 100"
-    anmeldung="Anmeldung erforderlich · max. 6 Personen"
-    status="neu"
-    hinweis="Anmeldung bei Birgit Wencelides: 📞 0157 73860418"
->}}
-Grundlagen im Umgang mit Tablets, Internet-Sicherheit, sichere Passwörter und Schutz vor Betrug.
-{{< /termin >}}
+{{< termine standort="marssel" >}}
 
 ## Was Sie erwartet
 
