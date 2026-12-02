@@ -4,6 +4,7 @@ date: 2026-03-03
 description: "Warum immer mehr Menschen von Windows auf Linux umsteigen."
 image: "/images/linux-tux.webp"
 image_alt: "Tux, das Maskottchen von Linux"
+draft: false
 ---
 
 ## Ein Thema mit großem Interesse

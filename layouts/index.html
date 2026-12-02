@@ -94,7 +94,11 @@
 </section>
 
 <!-- Aktueller Artikel Teaser -->
-{{ with (first 1 (where .Site.RegularPages "Section" "impulse")) }}
+{{/* Neuester Impuls mit "startseite: true"; gibt es keinen, der neueste Impuls */}}
+{{ $impulse := where .Site.RegularPages "Section" "impulse" }}
+{{ $hervorgehoben := where $impulse "Params.startseite" true }}
+{{ $kandidaten := cond (gt (len $hervorgehoben) 0) $hervorgehoben $impulse }}
+{{ with (first 1 $kandidaten.ByDate.Reverse) }}
 {{ range . }}
 <section class="artikel-teaser" aria-labelledby="teaser-heading">
     <div class="teaser-container">

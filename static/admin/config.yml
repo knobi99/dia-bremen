@@ -1,0 +1,276 @@
+# Sveltia CMS – Redaktion für dia-bremen.de
+# Anmeldung über Gitea (nur im NetBird-Netz erreichbar).
+
+backend:
+  name: gitea
+  repo: admin/dia-bremen-hugo
+  branch: main
+  base_url: https://git.knobi99.de
+  api_root: https://git.knobi99.de/api/v1
+  app_id: HIER-CLIENT-ID-AUS-GITEA-EINTRAGEN   # Platzhalter: Client-ID der OAuth2-App
+
+# Oberfläche auf Deutsch
+locale: de
+
+# Bilder liegen wie bisher in static/images und sind im Netz unter /images/ erreichbar
+media_folder: static/images
+public_folder: /images
+
+media_libraries:
+  default:
+    config:
+      slugify_filename: true       # Dateinamen ohne Leerzeichen und Sonderzeichen
+      transformations:
+        raster_image:
+          format: webp             # Fotos beim Hochladen in WebP umwandeln
+          quality: 82
+          width: 1600              # größere Bilder werden verkleinert (nie abgeschnitten)
+          height: 1600
+
+# Einträge wie in der Hugo-Welt: Markdown mit YAML-Kopf
+site_url: https://dia-bremen.de
+display_url: https://dia-bremen.de
+
+collections:
+- name: termine
+  label: Termine
+  label_singular: Termin
+  description: Sprechstunden, Kurse und Veranstaltungen. Jeder Termin erscheint automatisch auf der Seite
+    „Angebote“ und auf der Seite seines Standorts.
+  folder: content/termine
+  extension: md
+  format: yaml-frontmatter
+  create: true
+  delete: true
+  slug: '{{slug}}'
+  summary: '{{titel}} · {{standort}}'
+  sortable_fields:
+  - titel
+  - standort
+  - datum
+  - weight
+  fields:
+  - name: titel
+    label: Name des Termins
+    widget: string
+    hint: Zum Beispiel „Digitale Sprechstunde Marßel“. Das ist die Überschrift der Karte.
+  - name: typ
+    label: Art des Angebots
+    widget: select
+    default: Sprechstunde
+    options:
+    - Sprechstunde
+    - Kurs
+    - Workshop
+    - PC-Treff
+    hint: 'Bestimmt die Farbe des Etiketts und den Bereich auf der Seite „Angebote“: Sprechstunden, Kurse
+      oder Veranstaltungen.'
+  - name: status
+    label: Stand
+    widget: select
+    default: offen
+    options:
+    - label: Laufend
+      value: offen
+    - label: Neu
+      value: neu
+    - label: Ausgebucht
+      value: ausgebucht
+    hint: Wird als kleines Zeichen oben rechts auf der Karte angezeigt.
+  - name: standort
+    label: Standort
+    widget: select
+    options:
+    - label: Lesum
+      value: lesum
+    - label: Marßel
+      value: marssel
+    - label: St. Magnus
+      value: st-magnus
+    - label: Farge
+      value: farge
+    - label: Grohn
+      value: grohn
+    - label: Vegesack
+      value: vegesack
+    hint: Der Termin erscheint auf der Seite dieses Standorts. Ohne Standort erscheint er nur bei „Angebote“.
+  - name: rhythmus
+    label: Wann? (Text für die Karte)
+    widget: string
+    required: false
+    hint: Bei wiederkehrenden Terminen oder Kursen, genau so wie es auf der Karte stehen soll, z. B. „Jeden
+      2. und 4. Freitag im Monat“ oder „Ab 29. September 2026 · 10 Termine“. Bei einem einmaligen Termin
+      leer lassen und stattdessen das Datum eintragen.
+  - name: datum
+    label: Datum
+    widget: datetime
+    required: false
+    date_format: YYYY-MM-DD
+    time_format: false
+    format: YYYY-MM-DD
+    hint: 'Einmaliger Termin: das Datum. Nach diesem Tag verschwindet der Termin automatisch von der Seite.
+      Wiederkehrender Termin: Datum des ersten bzw. nächsten Termins (nur für Suchmaschinen und die Sortierung,
+      der Termin bleibt sichtbar).'
+  - name: wochentag
+    label: Wochentag (nur bei wiederkehrenden Terminen)
+    widget: select
+    required: false
+    options:
+    - Montags
+    - Dienstags
+    - Mittwochs
+    - Donnerstags
+    - Freitags
+    - Samstags
+    - Sonntags
+    hint: Steht vor der Uhrzeit, z. B. „Freitags 11:00–13:00 Uhr“.
+  - name: uhrzeit_von
+    label: Uhrzeit von
+    widget: string
+    required: false
+    pattern:
+    - ^[0-2][0-9]:[0-5][0-9]$
+    - 'Bitte so eintragen: 10:30'
+    hint: Im Format 10:30
+  - name: uhrzeit_bis
+    label: Uhrzeit bis
+    widget: string
+    required: false
+    pattern:
+    - ^[0-2][0-9]:[0-5][0-9]$
+    - 'Bitte so eintragen: 12:00'
+    hint: Im Format 12:00. Kann leer bleiben, dann steht „ab 10:30 Uhr“ auf der Karte.
+  - name: uhrzeit_zusatz
+    label: Zusatz hinter der Uhrzeit
+    widget: string
+    required: false
+    hint: Optional, z. B. „(90 Minuten)“.
+  - name: ort
+    label: Ort mit Adresse
+    widget: string
+    hint: 'Wie auf der Karte: Name des Ortes, Straße und Hausnummer, z. B. „SG Marßel, Stader Landstraße
+      100“.'
+  - name: anmeldung
+    label: Anmeldung
+    widget: string
+    default: Ohne Anmeldung
+    hint: Freier Text, z. B. „Ohne Anmeldung“ oder „Anmeldung erforderlich · max. 6 Personen“.
+  - name: anmeldelink
+    label: Link zur Anmeldung
+    widget: string
+    required: false
+    pattern:
+    - ^https?://
+    - Der Link muss mit https:// beginnen.
+    hint: Nur wenn man sich online anmelden kann. Der Link erscheint hinter dem Anmeldetext.
+  - name: beschreibung
+    label: Beschreibung
+    widget: text
+    required: false
+    hint: Ein bis drei Sätze, was die Besucher erwartet. Einfacher Text, ohne Formatierung.
+  - name: hinweis
+    label: Hinweis (gelber Kasten)
+    widget: text
+    required: false
+    hint: 'Zum Beispiel: Gerät mitbringen, Telefonnummer für Rückfragen, Ferienpause.'
+  - name: max_teilnehmer
+    label: Höchstzahl Teilnehmende
+    widget: number
+    value_type: int
+    required: false
+    hint: Nur bei Kursen mit Platzbegrenzung. Wird nicht angezeigt, hilft aber Suchmaschinen.
+  - name: laeuft_bis
+    label: Läuft bis
+    widget: datetime
+    required: false
+    date_format: YYYY-MM-DD
+    time_format: false
+    format: YYYY-MM-DD
+    hint: Optional. Nach diesem Tag wird auch ein wiederkehrender Termin ausgeblendet, z. B. am Ende eines
+      Kurses.
+  - name: weight
+    label: Reihenfolge
+    widget: number
+    value_type: int
+    required: false
+    default: 100
+    hint: Kleine Zahl = weiter oben innerhalb des Bereichs. Im Zweifel 100 lassen, dann steht der Termin
+      am Ende.
+- name: impulse
+  label: Digitale Impulse
+  label_singular: Impuls
+  description: Artikel für die Seite „Digitale Impulse“.
+  folder: content/impulse
+  extension: md
+  format: yaml-frontmatter
+  create: true
+  delete: true
+  slug: '{{slug}}'
+  summary: '{{title}} ({{date}})'
+  sortable_fields:
+  - title
+  - date
+  - draft
+  fields:
+  - name: title
+    label: Titel
+    widget: string
+    hint: Die Überschrift des Artikels. Sie erscheint auch in der Browser-Leiste und bei Google.
+  - name: h1
+    label: Lange Überschrift
+    widget: string
+    required: false
+    hint: Nur ausfüllen, wenn die Überschrift auf der Seite länger sein soll als der Titel.
+  - name: date
+    label: Datum
+    widget: datetime
+    date_format: YYYY-MM-DD
+    time_format: false
+    format: YYYY-MM-DD
+    hint: Veröffentlichungsdatum. Neuere Artikel stehen oben.
+  - name: autor
+    label: Autor/in
+    widget: string
+    required: false
+    hint: Wer hat den Artikel geschrieben?
+  - name: description
+    label: Teaser (Kurzbeschreibung)
+    widget: text
+    hint: Zwei bis drei Sätze. Erscheinen auf der Übersichtsseite und in Suchergebnissen.
+  - name: featured_image
+    label: Titelbild
+    widget: image
+    required: false
+    hint: Wird auf der Übersichtsseite und über dem Artikel gezeigt. Zu große Bilder werden beim Hochladen
+      automatisch verkleinert.
+  - name: image_alt
+    label: Bildbeschreibung
+    widget: string
+    required: false
+    hint: Ein Satz, was auf dem Bild zu sehen ist. Das liest ein Screenreader für blinde Menschen vor.
+  - name: bildquelle
+    label: Bildquelle
+    widget: string
+    hint: 'Pflichtfeld: Von wem ist das Bild? Zum Beispiel „Eigenes Foto“, „Eigenes Material“ oder „Pixabay,
+      Name des Fotografen“.'
+  - name: schlagwoerter
+    label: Schlagwörter
+    widget: list
+    required: false
+    hint: Zum Beispiel „WhatsApp“, „Sicherheit“. Mit „Hinzufügen“ ein Wort nach dem anderen eintragen.
+  - name: startseite
+    label: Auf der Startseite zeigen
+    widget: boolean
+    default: false
+    hint: Ja = dieser Artikel erscheint als „Aktueller Tipp“ auf der Startseite (der neueste mit „Ja“
+      gewinnt). Bei „Nein“ für alle Artikel zeigt die Startseite den neuesten Artikel.
+  - name: draft
+    label: Entwurf
+    widget: boolean
+    default: true
+    hint: Solange „Ja“ gewählt ist, bleibt der Artikel unsichtbar. Zum Veröffentlichen auf „Nein“ stellen
+      und speichern.
+  - name: body
+    label: Text
+    widget: markdown
+    hint: Der eigentliche Artikel. Überschriften, Listen und Links über die Symbolleiste.

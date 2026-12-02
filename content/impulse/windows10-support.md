@@ -5,6 +5,7 @@ date: 2025-12-01
 description: "Was das Ende des Windows-10-Supports bedeutet und welche Möglichkeiten Sie haben."
 image: "/images/windows10-ende.webp"
 image_alt: "Aufgeklapptes Notebook mit Windows-Startbildschirm im Dunkeln"
+draft: false
 ---
 
 **Warum dieser Artikel?**
