@@ -38,8 +38,8 @@ collections:
 - name: termine
   label: Termine
   label_singular: Termin
-  description: Sprechstunden, Kurse und Veranstaltungen. Jeder Termin erscheint automatisch auf der Seite
-    „Angebote“ und auf der Seite seines Standorts.
+  description: 'Sprechstunden, Kurse und Veranstaltungen. Jeder Termin erscheint automatisch auf der Seite
+    „Angebote“ und auf der Seite seines Standorts. Nach dem Speichern dauert es bis zu 15 Minuten, bis die Änderung auf der Website sichtbar ist.'
   folder: content/termine
   extension: md
   format: yaml-frontmatter
@@ -57,7 +57,7 @@ collections:
   - name: titel
     label: Name des Termins
     widget: string
-    hint: Zum Beispiel „Digitale Sprechstunde Marßel“. Das ist die Überschrift der Karte.
+    hint: 'Zum Beispiel „Digitale Sprechstunde Marßel“. Das ist die Überschrift der Karte. Nach dem Speichern dauert es bis zu 15 Minuten, bis die Änderung auf der Website sichtbar ist.'
   - name: typ
     label: Art des Angebots
     widget: select
@@ -203,7 +203,7 @@ collections:
 - name: impulse
   label: Digitale Impulse
   label_singular: Impuls
-  description: Artikel für die Seite „Digitale Impulse“.
+  description: 'Artikel für die Seite „Digitale Impulse“. Nach dem Speichern dauert es bis zu 15 Minuten, bis die Änderung auf der Website sichtbar ist.'
   folder: content/impulse
   extension: md
   format: yaml-frontmatter
@@ -219,7 +219,7 @@ collections:
   - name: title
     label: Titel
     widget: string
-    hint: Die Überschrift des Artikels. Sie erscheint auch in der Browser-Leiste und bei Google.
+    hint: 'Die Überschrift des Artikels. Sie erscheint auch in der Browser-Leiste und bei Google. Nach dem Speichern dauert es bis zu 15 Minuten, bis die Änderung auf der Website sichtbar ist.'
   - name: h1
     label: Lange Überschrift
     widget: string
