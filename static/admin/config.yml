@@ -12,6 +12,9 @@ backend:
 # Oberfläche auf Deutsch
 locale: de
 
+# Leere optionale Felder nicht in die Datei schreiben (sonst stehen überall leere Anführungszeichen)
+omit_empty_optional_fields: true
+
 # Bilder liegen wie bisher in static/images und sind im Netz unter /images/ erreichbar
 media_folder: static/images
 public_folder: /images
@@ -42,6 +45,7 @@ collections:
   format: yaml-frontmatter
   create: true
   delete: true
+  identifier_field: titel          # Dateiname aus dem Namen des Termins statt Zufallszahl
   slug: '{{slug}}'
   summary: '{{titel}} · {{standort}}'
   sortable_fields:
