@@ -166,7 +166,7 @@ Offener Austausch rund um PC, Tablet und Smartphone – Fragen willkommen, keine
     ort="Arbeit und Lernzentrum e.V. (Seminarraum 2), Hermann-Fortmann-Str. 18, 28759 Bremen"
     anmeldung="Für alle Menschen – einfach vorbeikommen"
     status="neu"
-    hinweis="Eigenes Gerät gern mitbringen – ein Computer steht bei Bedarf bereit. Ansprechpartnerin: Jabina Bless · Telefonnummer folgt"
+    hinweis="Eigenes Gerät gern mitbringen – ein Computer steht bei Bedarf bereit. Ansprechpartnerin: Jabina Bless · 📞 0178 – 1603960"
 >}}
 Wir helfen bei Smartphones und Apps, bei Internet und E-Mail, bei digitalen Anträgen und vielem mehr. <a href="/standorte/grohn/">Mehr zum Standort Grohn</a>
 {{< /termin >}}

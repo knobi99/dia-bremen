@@ -121,7 +121,7 @@ leaflet: true
     typ="Sprechstunde"
     ort="Arbeit und Lernzentrum e.V., Hermann-Fortmann-Str. 18"
     zeiten="Jeden 1. und 3. Montag · 13:00–15:00 Uhr"
-    kontakt="Jabina Bless · Telefonnummer folgt"
+    kontakt="Jabina Bless · 📞 0178 – 1603960"
 />}}
 {{< /stadtteil-karte >}}
 
