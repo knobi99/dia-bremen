@@ -2,7 +2,6 @@
 title: "Speicher voll? Teil 2 (iPhone): WhatsApp entrümpeln"
 description: "iPhone: So räumen Sie Videos und Bilder aus WhatsApp auf, ohne Ihre Chats zu verlieren. Teil 2 der Serie „Speicher voll? Platz schaffen!“"
 url: "/tipps/speicher-voll-iphone-teil2.html"
-draft: true
 build:
   list: never
 ---
@@ -24,66 +23,55 @@ build:
 <li>Ihr iPhone mit WhatsApp</li>
 <li>etwa 15 Minuten</li>
 </ul>
-<h4>Abschnitt A: Große Dateien finden und löschen</h4>
+<h4>Abschnitt A: Große Chats finden und aufräumen</h4>
 <ol class="tipp-schritte-gross">
 <li>
-<strong>WhatsApp öffnen</strong>
-<p>Tippen Sie unten rechts auf „Einstellungen“ (das Zahnrad).</p>
-{{< serie-bild datei="iphone-teil2-01-whatsapp-einstellungen.jpg" alt="WhatsApp auf dem iPhone mit dem Reiter „Einstellungen“ unten rechts" >}}
+<strong>Einstellungen öffnen</strong>
+<p>Öffnen Sie WhatsApp. Tippen Sie oben links auf die drei Punkte „⋯“ und dann auf „Einstellungen“.</p>
+{{< serie-bild datei="iphone-teil2-01-menue-einstellungen.jpg" alt="WhatsApp-Menü mit dem markierten Eintrag „Einstellungen“" >}}
 </li>
 <li>
 <strong>Speicher und Daten</strong>
 <p>Tippen Sie auf „Speicher und Daten“.</p>
-{{< serie-bild datei="iphone-teil2-02-speicher-und-daten.jpg" alt="WhatsApp-Einstellungen mit dem Eintrag „Speicher und Daten“" >}}
+{{< serie-bild datei="iphone-teil2-02-speicher-und-daten.jpg" alt="WhatsApp-Einstellungen mit dem markierten Eintrag „Speicher und Daten“" >}}
 </li>
 <li>
-<strong>Speicher verwalten</strong>
-<p>Tippen Sie auf „Speicher verwalten“. Sie sehen jetzt, wie viel Platz WhatsApp braucht.</p>
-{{< serie-bild datei="iphone-teil2-03-speicher-verwalten.jpg" alt="Die Seite „Speicher verwalten“ in WhatsApp" >}}
+<strong>Speicher freigeben</strong>
+<p>Tippen Sie ganz oben auf „Speicher freigeben“.</p>
+{{< serie-bild datei="iphone-teil2-03-speicher-freigeben.jpg" alt="Seite „Speicher und Daten“ mit dem markierten Eintrag „Speicher freigeben“" >}}
 </li>
-<li>
-<strong>Größer als 5 MB</strong>
-<p>Tippen Sie auf „Größer als 5 MB“. Hier stehen die größten Dateien, meist Videos.</p>
-{{< serie-bild datei="iphone-teil2-04-groesser-5mb.jpg" alt="Liste „Größer als 5 MB“ mit den größten Dateien" >}}
-</li>
-<li>
-<strong>Auswählen und löschen</strong>
-<p>Tippen Sie oben rechts auf „Auswählen“. Tippen Sie dann die Dateien an, die weg sollen. Tippen Sie unten auf den Papierkorb 🗑️ und bestätigen Sie mit „Löschen“.</p>
-{{< serie-bild datei="iphone-teil2-05-auswaehlen-loeschen.jpg" alt="Ausgewählte Dateien mit Papierkorb-Symbol unten" >}}
-</li>
-</ol>
-<h4>Abschnitt B: Chats mit vielen Dateien aufräumen</h4>
-<ol class="tipp-schritte-gross">
 <li>
 <strong>Chats nach Größe ansehen</strong>
-<p>Gehen Sie zurück zu „Speicher verwalten“. Weiter unten sehen Sie Ihre Chats, sortiert nach Größe.</p>
-{{< serie-bild datei="iphone-teil2-06-chats-nach-groesse.jpg" alt="Chats in WhatsApp, sortiert nach Größe" >}}
+<p>Unten bei „Speicherdetails“ stehen Ihre Chats, die größten zuerst. Rechts sehen Sie, wie viel Platz jeder Chat braucht. Oft ist es eine Gruppe.</p>
+{{< serie-bild datei="iphone-teil2-04-chats-nach-groesse.jpg" alt="Seite „Speicher freigeben“ mit der Liste der Chats und ihrer Größe, die Größenangaben sind markiert" >}}
 </li>
 <li>
-<strong>Größten Chat öffnen</strong>
-<p>Tippen Sie auf den größten Chat, oft eine Gruppe.</p>
+<strong>Größten Chat antippen und auswählen</strong>
+<p>Tippen Sie auf den Chat ganz oben in der Liste. Dort sehen Sie seine Dateien, die größten zuerst. Tippen Sie die Bilder an, die weg sollen. Bei jedem erscheint ein grüner Haken. Tippen Sie dann unten rechts auf den Papierkorb 🗑️.</p>
+{{< serie-bild datei="iphone-teil2-06-auswaehlen-loeschen.jpg" alt="Zwei ausgewählte Bilder mit grünem Haken, der Papierkorb unten rechts ist markiert" >}}
 </li>
 <li>
-<strong>Dateien auswählen</strong>
-<p>Tippen Sie oben rechts auf „Auswählen“. Wählen Sie Videos und Bilder aus, die Sie nicht mehr brauchen, und löschen Sie sie wie oben.</p>
-{{< serie-bild datei="iphone-teil2-07-chat-dateien.jpg" alt="Die Dateien eines einzelnen Chats" >}}
+<strong>Löschen bestätigen</strong>
+<p>WhatsApp fragt nach. Tippen Sie auf „Objekt löschen“.</p>
+{{< serie-bild datei="iphone-teil2-07-objekt-loeschen.jpg" alt="Rückfrage „Auswahl löschen?“ mit dem markierten Eintrag „Objekt löschen“" >}}
 </li>
 </ol>
-<h4>Abschnitt C: Damit der Speicher nicht wieder voll läuft</h4>
+<p>Wiederholen Sie das bei den nächsten Chats in der Liste, solange Sie mögen.</p>
+<h4>Abschnitt B: Damit der Speicher nicht wieder voll läuft</h4>
 <ol class="tipp-schritte-gross">
 <li>
 <strong>Zurück zu „Speicher und Daten“</strong>
-<p>Gehen Sie ein paar Schritte zurück, bis Sie wieder bei „Speicher und Daten“ sind.</p>
+<p>Gehen Sie mit dem Pfeil oben links zurück, bis Sie wieder bei „Speicher und Daten“ sind.</p>
 </li>
 <li>
-<strong>Medien-Auto-Download</strong>
-<p>Dort sehen Sie vier Einträge: „Fotos“, „Audio“, „Videos“ und „Dokumente“.</p>
-{{< serie-bild datei="iphone-teil2-08-medien-auto-download.jpg" alt="Bereich „Medien-Auto-Download“ mit vier Einträgen" >}}
+<strong>Autom. Download von Medien</strong>
+<p>Weiter unten steht „Autom. Download von Medien“. Dort sehen Sie vier Einträge: „Fotos“, „Audio“, „Videos“ und „Dokumente“.</p>
+{{< serie-bild datei="iphone-teil2-08-autom-download.jpg" alt="Bereich „Autom. Download von Medien“ mit den Einträgen Fotos, Audio, Videos und Dokumente" >}}
 </li>
 <li>
-<strong>Auf „Nie“ stellen</strong>
-<p>Tippen Sie auf „Videos“ und wählen Sie „Nie“. Machen Sie dasselbe bei „Dokumente“. Bei „Fotos“ können Sie „WLAN“ stehen lassen.</p>
-{{< serie-bild datei="iphone-teil2-09-nie-auswaehlen.jpg" alt="Auswahl „Nie“, „WLAN“ oder „WLAN und mobile Daten“" >}}
+<strong>Auf „Niemals“ stellen</strong>
+<p>Tippen Sie auf „Videos“ und wählen Sie „Niemals“. Ein grüner Haken zeigt die Auswahl. Gehen Sie mit dem Pfeil zurück. In der Liste steht jetzt bei „Videos“ das Wort „Aus“. Machen Sie dasselbe bei „Dokumente“. Bei „Fotos“ können Sie „WLAN“ stehen lassen.</p>
+{{< serie-bild datei="iphone-teil2-09-niemals-auswaehlen.jpg" alt="Auswahl bei „Videos“ mit „Niemals“, „WLAN“ und „WLAN & Mobilfunk“, „Niemals“ ist markiert" >}}
 </li>
 <li>
 <strong>Fertig</strong>
@@ -95,9 +83,24 @@ build:
 <p><strong>WLAN</strong> ist das drahtlose Internet zu Hause. <strong>Mobile Daten</strong> sind das Internet über Ihren Handyvertrag.</p>
 </div>
 <div class="tipp-hinweis">
-💡 <strong>Extra-Tipp:</strong> WhatsApp kann Bilder automatisch in Ihre App „Fotos“ kopieren. Das füllt den Speicher doppelt. Ausschalten: unten auf „Einstellungen“, dann „Chats“ und bei „In Fotos sichern“ auf „Nie“ stellen. Für eine einzelne Gruppe: Gruppe öffnen, oben auf den Gruppennamen tippen, „In Fotos sichern“ und „Nie“ wählen.
+💡 <strong>Extra-Tipp:</strong> WhatsApp kann empfangene Bilder und Videos automatisch in Ihre App „Fotos“ kopieren. Das füllt den Speicher doppelt. So schalten Sie es aus:
 </div>
-{{< serie-bild datei="iphone-teil2-10-in-fotos-sichern.jpg" alt="Gruppeninfo mit dem Eintrag „In Fotos sichern“" >}}
+<ol class="tipp-schritte-gross">
+<li>
+<strong>Chats</strong>
+<p>Öffnen Sie die WhatsApp-Einstellungen und tippen Sie auf „Chats“.</p>
+{{< serie-bild datei="iphone-teil2-10-einstellungen-chats.jpg" alt="WhatsApp-Einstellungen mit dem markierten Eintrag „Chats“" >}}
+</li>
+<li>
+<strong>In Fotos speichern</strong>
+<p>Der Schalter bei „In Fotos speichern“ soll grau sein, dann ist er aus.</p>
+{{< serie-bild datei="iphone-teil2-11-in-fotos-speichern.jpg" alt="Seite „Chats“ mit dem markierten, ausgeschalteten Schalter „In Fotos speichern“" >}}
+</li>
+</ol>
+<div class="tipp-hinweis">
+💡 <strong>Etwas nicht gefunden?</strong> Tippen Sie in den Einstellungen oben auf „Suchen“ und geben Sie „Foto“ ein. WhatsApp zeigt Ihnen dann „In Fotos speichern“ an.
+</div>
+{{< serie-bild datei="iphone-teil2-12-suche-foto.jpg" alt="Suchfeld in den Einstellungen mit dem Wort „Foto“ und dem Treffer „In Fotos speichern“" >}}
 <p><strong>Ausblick:</strong> Nächste Woche zeigen wir, wie Sie Ihre Fotos sicher auslagern, ohne dass eins verloren geht.</p>
 {{< serie-fuss teil="2" geraet="iphone" />}}
 </div>

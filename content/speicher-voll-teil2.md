@@ -2,7 +2,6 @@
 title: "Speicher voll? Teil 2: WhatsApp entrümpeln"
 description: "Android-Handy: So räumen Sie Videos und Bilder aus WhatsApp auf, ohne Ihre Chats zu verlieren. Teil 2 der Serie „Speicher voll? Platz schaffen!“"
 url: "/tipps/speicher-voll-teil2.html"
-draft: true
 build:
   list: never
 ---

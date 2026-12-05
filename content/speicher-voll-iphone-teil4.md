@@ -85,7 +85,7 @@ build:
 </div>
 <h4>Checkliste für die Zukunft</h4>
 <ul>
-<li>✅ Einmal im Monat WhatsApp „Speicher verwalten“ ansehen</li>
+<li>✅ Einmal im Monat WhatsApp „Speicher freigeben“ ansehen</li>
 <li>✅ Die Fotosicherung (iCloud oder Google Fotos) eingeschaltet lassen</li>
 <li>✅ Immer 10–15 % Speicher frei lassen</li>
 <li>✅ Neue Apps nur installieren, wenn Sie sie wirklich brauchen</li>

@@ -11,7 +11,7 @@
   url_iphone: "/tipps/speicher-voll-iphone-teil2.html"
   dauer: "ca. 10–15 Minuten"
   intro: "WhatsApp ist oft der größte Platzfresser. Mit dem eigenen Werkzeug räumen Sie Videos und Bilder auf. Ihre Chats bleiben dabei erhalten."
-  live: false
+  live: true
 - titel: "Fotos sicher auslagern"
   url: "/tipps/speicher-voll-teil3.html"
   url_iphone: "/tipps/speicher-voll-iphone-teil3.html"
