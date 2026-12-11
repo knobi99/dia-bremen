@@ -1,0 +1,32 @@
+{{- /* Erzeugt schema.org-Veranstaltungsdaten (JSON-LD) für alle sichtbaren Termine mit Datum. */ -}}
+{{- range partial "termine-sichtbar.html" (dict) -}}
+{{- $p := .Params -}}
+{{- if and $p.datum $p.uhrzeit_von -}}
+  {{- $st := dict -}}
+  {{- with $p.standort -}}{{- $st = (index hugo.Data.standorte .) | default dict -}}{{- end -}}
+  {{- $teile := split $p.ort ", " -}}
+  {{- $ortname := index $teile 0 -}}
+  {{- $strasse := cond (gt (len $teile) 1) (index $teile 1) ($st.strasse | default "") -}}
+  {{- $tag := time.AsTime $p.datum | time.Format "2006-01-02" -}}
+  {{- $von := time.AsTime (printf "%sT%s:00" $tag $p.uhrzeit_von) "Europe/Berlin" -}}
+  {{- $verfuegbar := "https://schema.org/InStock" -}}
+  {{- if eq $p.status "ausgebucht" -}}{{- $verfuegbar = "https://schema.org/SoldOut" -}}{{- else if $p.max_teilnehmer -}}{{- $verfuegbar = "https://schema.org/LimitedAvailability" -}}{{- end -}}
+  {{- $d := dict
+      "@context" "https://schema.org"
+      "@type" "EducationEvent"
+      "name" (printf "%s – %s" $p.titel $ortname)
+      "description" ($p.beschreibung | plainify)
+      "startDate" ($von.Format "2006-01-02T15:04:05-07:00")
+      "eventAttendanceMode" "https://schema.org/OfflineEventAttendanceMode"
+      "eventStatus" "https://schema.org/EventScheduled"
+      "location" (dict "@type" "Place" "name" $ortname "address" (dict "@type" "PostalAddress" "streetAddress" $strasse "addressLocality" "Bremen" "postalCode" ($st.plz | default "") "addressCountry" "DE"))
+      "organizer" (dict "@type" "Organization" "name" "Digital im Alter Bremen-Nord" "url" "https://dia-bremen.de/")
+      "offers" (dict "@type" "Offer" "price" "0" "priceCurrency" "EUR" "availability" $verfuegbar "url" "https://dia-bremen.de/angebote/") -}}
+  {{- if $p.uhrzeit_bis -}}
+    {{- $bis := time.AsTime (printf "%sT%s:00" $tag $p.uhrzeit_bis) "Europe/Berlin" -}}
+    {{- $d = merge $d (dict "endDate" ($bis.Format "2006-01-02T15:04:05-07:00")) -}}
+  {{- end -}}
+  {{- with $p.max_teilnehmer -}}{{- $d = merge $d (dict "maximumAttendeeCapacity" .) -}}{{- end }}
+<script type="application/ld+json">{{ $d | jsonify | safeJS }}</script>
+{{ end -}}
+{{- end -}}

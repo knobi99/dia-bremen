@@ -42,68 +42,7 @@ In Lesum gibt es zwei Anlaufstellen für digitale Fragen. In der Stadtbibliothek
 
 ## Wann und wo
 
-{{< termin
-    typ="Sprechstunde"
-    name="Sprechstunde Stadtbibliothek Lesum"
-    datum="Jeden 2. und 4. Freitag im Monat"
-    uhrzeit="Freitags 11:00–13:00 Uhr"
-    ort="Stadtbibliothek Lesum, Hindenburgstraße 31"
-    anmeldung="Ohne Anmeldung"
-    hinweis="Bringen Sie Ihr eigenes Gerät mit. Bei großem Andrang kann es Wartezeiten geben."
->}}
-Individuelle Hilfe bei Problemen mit Smartphone, Tablet oder Computer.
-{{< /termin >}}
-
-{{< termin
-    typ="Kurs"
-    name="Tablet-Kurs für Einsteiger"
-    datum="Ab 23. September 2026 · 10 Termine"
-    uhrzeit="Mittwochs 10:30–12:00 Uhr"
-    ort="Stadtbibliothek Lesum, Hindenburgstraße 31"
-    anmeldung="Anmeldung erforderlich · max. 6 Personen"
-    status="ausgebucht"
-    hinweis="Neue Kurstermine veröffentlichen wir in der Presse, hier auf der Website und auf unserem WhatsApp-Kanal."
->}}
-Schritt für Schritt den Umgang mit dem Apple iPad lernen. Das Gerät stellen wir für die Dauer des Kurses kostenlos zur Verfügung.
-{{< /termin >}}
-
-{{< termin
-    typ="PC-Treff"
-    name="Linux-Café"
-    datum="Ab 20. Oktober 2026 · jeden 3. Dienstag im Monat"
-    uhrzeit="Dienstags 16:00–18:00 Uhr"
-    ort="Stadtbibliothek Lesum, Hindenburgstraße 31"
-    anmeldung="Ohne Anmeldung"
-    status="neu"
-    hinweis="Eigenen Laptop gern mitbringen, Installationsmaterial ist vorhanden. Gemeinsam mit der Stadtbibliothek Bremen."
->}}
-Offener Treff rund um Linux und freie Software, für Anfänger und Erfahrene. Bei Kaffee wird zusammen ausprobiert, installiert und gefragt. Den Rundbrief zum Linux-Café bekommen Sie, wenn Sie uns an <a href="mailto:hallo@dia-bremen.de">hallo@dia-bremen.de</a> schreiben. <a href="/impulse/linux-cafe-lesum/">Mehr zum Linux-Café</a>
-{{< /termin >}}
-
-{{< termin
-    typ="Workshop"
-    name="Digital Dabei in … Lesum"
-    datum="Jeden 1. Freitag im Monat · Nächster Termin: 4. Dezember 2026"
-    uhrzeit="Freitags 10:30–12:00 Uhr (90 Minuten)"
-    ort="Stadtbibliothek Lesum, Hindenburgstraße 31"
-    anmeldung="Anmeldung über die Stadtbibliothek Lesum · max. 15 Personen"
-    status="ausgebucht"
-    hinweis="Anmeldung: 📞 0421 361-7142 (Stadtbibliothek Lesum). Neue Termine veröffentlichen wir in der Presse, hier auf der Website und auf unserem WhatsApp-Kanal."
->}}
-Jeden Monat ein anderes Thema, mit kurzem Vortrag, Ausprobieren und Zeit für Fragen. Am 4. Dezember geht es um die Zeitung digital: Wie lese ich sie online, zum Beispiel am Tablet? Den Termin gestalten wir gemeinsam mit dem WESER-KURIER. Er ist bereits ausgebucht, wie schon der Auftakt zum Thema Passwort-Manager.
-{{< /termin >}}
-
-{{< termin
-    typ="Workshop"
-    name="New Technology Guides – Nebelthau"
-    datum="Jeden 2. Freitag im Monat"
-    uhrzeit="Freitags 16:00–20:00 Uhr"
-    ort="Nebelthau-Gymnasium, Lesumer Heerstraße 38"
-    anmeldung="Ohne Anmeldung"
-    hinweis="In den Schulferien finden keine Termine statt!"
->}}
-Junge Digital Natives erklären geduldig Smartphone, Tablet und Computer – von Apps über E-Mail bis zur sicheren Internetnutzung.
-{{< /termin >}}
+{{< termine standort="lesum" >}}
 
 ## Was Sie erwartet
 

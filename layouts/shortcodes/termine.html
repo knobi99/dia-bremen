@@ -1,0 +1,5 @@
+{{- /* {{< termine bereich="1" >}} oder {{< termine standort="lesum" >}} */ -}}
+{{- range partial "termine-sichtbar.html" (dict "standort" (.Get "standort") "bereich" (.Get "bereich")) -}}
+{{ partial "termin-karte.html" . }}
+
+{{ end -}}

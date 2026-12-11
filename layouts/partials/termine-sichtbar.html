@@ -1,0 +1,39 @@
+{{- /*
+  Liefert die sichtbaren Termine, sortiert.
+  Aufruf: partial "termine-sichtbar.html" (dict "standort" "lesum" "bereich" "1")
+  - standort (optional): nur Termine dieses Standorts
+  - bereich  (optional): 1 = Sprechstunden, 2 = Kurse, 3 = alles andere
+  Ausgeblendet werden: Termine mit abgelaufenem "laeuft_bis" und einmalige
+  Termine (ohne "rhythmus"), deren Datum vorbei ist. Beides gilt zum Zeitpunkt
+  des Seitenaufbaus (Build).
+  Sortierung: Bereich, dann "weight" (kleiner = weiter oben; ohne Angabe ans Ende
+  des Bereichs), dann Datum, dann Titel.
+*/ -}}
+{{- $heute := now.Format "2006-01-02" -}}
+{{- $items := slice -}}
+{{- with site.GetPage "/termine" -}}
+{{- range .Pages -}}
+  {{- $p := .Params -}}
+  {{- $zeigen := true -}}
+  {{- with $p.laeuft_bis -}}
+    {{- if lt (time.AsTime . | time.Format "2006-01-02") $heute -}}{{- $zeigen = false -}}{{- end -}}
+  {{- end -}}
+  {{- if and $zeigen $p.datum (not $p.rhythmus) -}}
+    {{- if lt (time.AsTime $p.datum | time.Format "2006-01-02") $heute -}}{{- $zeigen = false -}}{{- end -}}
+  {{- end -}}
+  {{- $typ := $p.typ | default "Sprechstunde" -}}
+  {{- $b := 3 -}}
+  {{- if eq $typ "Sprechstunde" -}}{{- $b = 1 -}}{{- else if eq $typ "Kurs" -}}{{- $b = 2 -}}{{- end -}}
+  {{- if and $zeigen $.standort (ne $p.standort $.standort) -}}{{- $zeigen = false -}}{{- end -}}
+  {{- if and $zeigen $.bereich (ne (string $b) (string $.bereich)) -}}{{- $zeigen = false -}}{{- end -}}
+  {{- if $zeigen -}}
+    {{- $w := cond (gt .Weight 0) .Weight 9999 -}}
+    {{- $d := "9999-12-31" -}}
+    {{- with $p.datum -}}{{- $d = time.AsTime . | time.Format "2006-01-02" -}}{{- end -}}
+    {{- $items = $items | append (dict "key" (printf "%d|%05d|%s|%s" $b $w $d (lower ($p.titel | default ""))) "page" .) -}}
+  {{- end -}}
+{{- end -}}
+{{- end -}}
+{{- $out := slice -}}
+{{- range sort $items "key" -}}{{- $out = $out | append .page -}}{{- end -}}
+{{- return $out -}}

@@ -1,0 +1,8 @@
+# Adressdaten der Standorte. Wird nur für die automatisch erzeugten
+# Veranstaltungs-Daten (JSON-LD, Suchmaschinen) gebraucht.
+lesum:     { name: "Stadtbibliothek Lesum",          strasse: "Hindenburgstraße 31",      plz: "28717" }
+marssel:   { name: "SG Marßel",                      strasse: "Stader Landstraße 100",    plz: "28719" }
+st-magnus: { name: "Begegnungszentrum St. Magnus",   strasse: "Unter den Linden 24",      plz: "28759" }
+farge:     { name: "Begegnungszentrum Farge",        strasse: "Farger Straße 136",        plz: "28779" }
+grohn:     { name: "Arbeit und Lernzentrum Grohn",   strasse: "Hermann-Fortmann-Straße 18", plz: "28759" }
+vegesack:  { name: "Bürgerhaus Vegesack",            strasse: "Kirchheide 49",            plz: "28757" }

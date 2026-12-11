@@ -36,22 +36,11 @@ hero_image: "/images/hero-weser.webp"
 }
 </script>
 
-In Grohn gibt es unsere Sprechstunde im Arbeit und Lernzentrum e.V. (alz) in der Hermann-Fortmann-Straße. Sie findet am 1. und 3. Montag im Monat nachmittags statt und richtet sich an alle, nicht nur an Ältere. Eine Anmeldung brauchen Sie nicht. Ansprechpartnerin vor Ort ist Jabina Bless, erreichbar unter 0178 – 1603960.
+In Grohn gibt es unsere Sprechstunde im Arbeit und Lernzentrum e.V. (alz) in der Hermann-Fortmann-Straße. Sie findet am 1. und 3. Montag im Monat nachmittags statt und richtet sich an alle, nicht nur an Ältere. Eine Anmeldung brauchen Sie nicht. Ansprechpartnerin vor Ort ist Jabina Bless, ihre Telefonnummer reichen wir in Kürze nach.
 
 ## Wann und wo
 
-{{< termin
-    typ="Sprechstunde"
-    name="Digitale Sprechstunde in Grohn"
-    datum="Jeden 1. und 3. Montag im Monat"
-    uhrzeit="Montags 13:00–15:00 Uhr"
-    ort="Arbeit und Lernzentrum e.V. (Seminarraum 2), Hermann-Fortmann-Str. 18, 28759 Bremen"
-    anmeldung="Für alle Menschen – einfach vorbeikommen"
-    status="neu"
-    hinweis="Eigenes Gerät gern mitbringen – ein Computer steht bei Bedarf bereit. Ansprechpartnerin: Jabina Bless · 📞 0178 – 1603960"
->}}
-Wir helfen bei Smartphones und Apps, bei Internet und E-Mail, bei digitalen Anträgen und vielem mehr.
-{{< /termin >}}
+{{< termine standort="grohn" >}}
 
 ## Was Sie erwartet
 

@@ -1,0 +1,50 @@
+{{- /* Eine Termin-Karte. Aufruf mit der Termin-Seite als Kontext. */ -}}
+{{- $p := .Params -}}
+{{- $typ := $p.typ | default "Sprechstunde" -}}
+{{- $status := $p.status | default "offen" -}}
+{{- $monate := slice "Januar" "Februar" "März" "April" "Mai" "Juni" "Juli" "August" "September" "Oktober" "November" "Dezember" -}}
+{{- $tage := slice "Sonntag" "Montag" "Dienstag" "Mittwoch" "Donnerstag" "Freitag" "Samstag" -}}
+{{- $wann := $p.rhythmus -}}
+{{- if and (not $wann) $p.datum -}}
+  {{- $t := time.AsTime $p.datum -}}
+  {{- $wann = printf "%s, %d. %s %d" (index $tage (int $t.Weekday)) $t.Day (index $monate (sub (int $t.Month) 1)) $t.Year -}}
+{{- end -}}
+{{- $zeit := "" -}}
+{{- if $p.uhrzeit_von -}}
+  {{- if $p.uhrzeit_bis -}}{{- $zeit = printf "%s–%s Uhr" $p.uhrzeit_von $p.uhrzeit_bis -}}{{- else -}}{{- $zeit = printf "ab %s Uhr" $p.uhrzeit_von -}}{{- end -}}
+  {{- with $p.wochentag -}}{{- $zeit = printf "%s %s" . $zeit -}}{{- end -}}
+  {{- with $p.uhrzeit_zusatz -}}{{- $zeit = printf "%s %s" $zeit . -}}{{- end -}}
+{{- end -}}
+
+<div class="termin-karte">
+
+    <div class="termin-karte-kopf">
+        <span class="termin-typ termin-typ--{{ $typ | lower | replaceRE " " "-" }}">{{ $typ }}</span>
+        {{ if eq $status "ausgebucht" }}
+        <span class="termin-status termin-status--ausgebucht">✅ Ausgebucht</span>
+        {{ else if eq $status "neu" }}
+        <span class="termin-status termin-status--neu">🟢 Neu</span>
+        {{ else }}
+        <span class="termin-status termin-status--offen">🔄 Laufend</span>
+        {{ end }}
+    </div>
+
+    <h3 class="termin-name">{{ $p.titel }}</h3>
+
+    <div class="termin-infos">
+        {{ with $wann }}<div class="termin-info"><span>📅</span> <span>{{ . }}</span></div>{{ end }}
+        {{ with $zeit }}<div class="termin-info"><span>🕐</span> <span>{{ . }}</span></div>{{ end }}
+        <div class="termin-info"><span>📍</span> <span>{{ $p.ort }}</span></div>
+        <div class="termin-info"><span>👥</span> <span>{{ $p.anmeldung | default "Ohne Anmeldung" }}{{ with $p.anmeldelink }} · <a href="{{ . }}">Zur Anmeldung</a>{{ end }}</span></div>
+        <div class="termin-info"><span>💰</span> <span>Kostenlos</span></div>
+    </div>
+
+    {{ with $p.beschreibung }}
+    <p class="termin-beschreibung">{{ . | safeHTML }}</p>
+    {{ end }}
+
+    {{ with $p.hinweis }}
+    <div class="termin-hinweis">💡 {{ . }}</div>
+    {{ end }}
+
+</div>
