@@ -17,7 +17,7 @@
   url_iphone: "/tipps/speicher-voll-iphone-teil3.html"
   dauer: "ca. 15 Minuten plus Wartezeit"
   intro: "Erst sichern, dann Platz freigeben: So bringen Sie Ihre Fotos mit Google Fotos in Sicherheit, ohne dass eines verloren geht."
-  live: false
+  live: true
 - titel: "Apps, Cache und Downloads aufräumen"
   url: "/tipps/speicher-voll-teil4.html"
   url_iphone: "/tipps/speicher-voll-iphone-teil4.html"

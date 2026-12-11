@@ -2,7 +2,6 @@
 title: "Speicher voll? Teil 3: Fotos sicher auslagern"
 description: "Android-Handy: Fotos mit Google Fotos sichern und danach Platz auf dem Handy freigeben. Teil 3 der Serie „Speicher voll? Platz schaffen!“"
 url: "/tipps/speicher-voll-teil3.html"
-draft: true
 build:
   list: never
 ---

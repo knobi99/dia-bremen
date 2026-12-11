@@ -2,7 +2,6 @@
 title: "Speicher voll? Teil 3 (iPhone): Fotos sicher auslagern"
 description: "iPhone: Fotos mit iCloud sichern und danach Platz auf dem iPhone sparen. Teil 3 der Serie „Speicher voll? Platz schaffen!“"
 url: "/tipps/speicher-voll-iphone-teil3.html"
-draft: true
 build:
   list: never
 ---
