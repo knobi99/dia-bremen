@@ -7,7 +7,7 @@ backend:
   branch: main
   base_url: https://git.knobi99.de
   api_root: https://git.knobi99.de/api/v1
-  app_id: HIER-CLIENT-ID-AUS-GITEA-EINTRAGEN   # Platzhalter: Client-ID der OAuth2-App
+  app_id: 8fe54b96-fc43-420a-b78f-330eff7aa20a   # Client-ID der OAuth2-App (öffentlich, kein Geheimnis)
 
 # Oberfläche auf Deutsch
 locale: de
