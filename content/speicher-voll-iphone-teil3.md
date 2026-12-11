@@ -66,8 +66,8 @@ build:
 <ol class="tipp-schritte-gross">
 <li>
 <strong>Am iPhone prüfen</strong>
-<p>Öffnen Sie die App „Fotos“ und scrollen Sie ganz nach unten. Dort steht „Wird synchronisiert“ oder „Auf dem neuesten Stand“. Erst bei „Auf dem neuesten Stand“ sind alle Fotos gesichert.</p>
-{{< serie-bild datei="iphone-teil3-06-auf-dem-neuesten-stand.jpg" alt="Ende der Fotos-Übersicht mit der Anzeige „Auf dem neuesten Stand“" >}}
+<p>Gehen Sie zurück zur Seite „Fotos“ in den iCloud-Einstellungen (Einstellungen → Ihr Name → iCloud → Fotos). Dort steht in der Zeile „Status“, wie weit die Sicherung ist. „Wird synchronisiert“ heißt: Es werden noch Fotos hochgeladen. Warten Sie, bis dort eine Zeitangabe steht, zum Beispiel „Vor 8 Minuten synchronisiert“. Dann ist alles gesichert. In der Zeile „In iCloud“ sehen Sie, wie viele Fotos und Videos schon in der iCloud liegen.</p>
+{{< serie-bild datei="iphone-teil3-06-synchronisiert.jpg" alt="iCloud-Seite „Fotos“ mit der Zeile „Status: Vor 8 Minuten synchronisiert“" >}}
 </li>
 <li>
 <strong>Zur Sicherheit am Computer prüfen</strong>
