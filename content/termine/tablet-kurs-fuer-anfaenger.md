@@ -3,8 +3,8 @@ titel: "Tablet-Kurs für Anfänger"
 typ: "Kurs"
 status: "neu"
 standort: "marssel"
-rhythmus: "Ab 29. September 2026 · 10 Termine"
-datum: 2026-09-29
+rhythmus: "Ab 26. Januar 2027 · 10 Termine"
+datum: 2027-01-26
 wochentag: "Dienstags"
 uhrzeit_von: "15:30"
 uhrzeit_bis: "17:30"
