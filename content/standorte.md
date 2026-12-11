@@ -61,7 +61,7 @@ leaflet: true
 {{< standort-venue
     typ="Kurs"
     ort="Tablet-Kurs, SG Marßel"
-    zeiten="Ab 29. September 2026 · Dienstags 15:30–17:30 Uhr"
+    zeiten="Ab 26. Januar 2027 · Dienstags 15:30–17:30 Uhr"
     kontakt="Birgit Wencelides · 0157 73860418"
 />}}
 {{< /stadtteil-karte >}}
