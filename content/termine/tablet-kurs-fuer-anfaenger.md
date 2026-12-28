@@ -1,5 +1,5 @@
 ---
-titel: "Tablet-Kurs für Anfänger"
+titel: "iPad-Kurs für Anfänger"
 typ: "Kurs"
 status: "neu"
 standort: "marssel"
@@ -13,5 +13,5 @@ anmeldung: "Anmeldung erforderlich · max. 6 Personen"
 hinweis: "Anmeldung bei Birgit Wencelides: 📞 0157 73860418"
 max_teilnehmer: 6
 weight: 80
-beschreibung: "Grundlagen im Umgang mit Tablets, Internet-Sicherheit, sichere Passwörter und Schutz vor Betrug."
+beschreibung: "Grundlagen im Umgang mit dem Apple iPad, Internet-Sicherheit, sichere Passwörter und Schutz vor Betrug. Für die Dauer des Kurses stellen wir Ihnen das Gerät kostenlos zur Verfügung."
 ---

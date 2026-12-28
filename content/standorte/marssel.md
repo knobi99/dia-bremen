@@ -1,6 +1,6 @@
 ---
 title: "Smartphone- & Tablet-Hilfe in Marßel Bremen"
-description: "Sprechstunde und Tablet-Anfängerkurs in der SG Marßel – kostenlose digitale Hilfe für Senioren in Marßel, betreut von Birgit Wencelides."
+description: "Sprechstunde und iPad-Anfängerkurs in der SG Marßel – kostenlose digitale Hilfe für Senioren in Marßel, betreut von Birgit Wencelides."
 h1: "Digitale Hilfe für Senioren in Marßel"
 hero_image: "/images/standort-marssel.webp"
 ---
@@ -11,7 +11,7 @@ hero_image: "/images/standort-marssel.webp"
   "@type": "LocalBusiness",
   "name": "Digital im Alter Bremen-Nord – Sprechstunde Marßel",
   "parentOrganization": { "@type": "Organization", "name": "Digital im Alter Bremen-Nord", "url": "https://dia-bremen.de/" },
-  "description": "Sprechstunde und Tablet-Anfängerkurs in der SG Marßel – kostenlose digitale Hilfe für Senioren in Marßel, betreut von Birgit Wencelides.",
+  "description": "Sprechstunde und iPad-Anfängerkurs in der SG Marßel – kostenlose digitale Hilfe für Senioren in Marßel, betreut von Birgit Wencelides.",
   "url": "https://dia-bremen.de/standorte/marssel/",
   "telephone": "+4915773860418",
   "address": {
@@ -37,7 +37,7 @@ hero_image: "/images/standort-marssel.webp"
 }
 </script>
 
-In der SG Marßel treffen wir uns zweimal im Monat zur offenen Sprechstunde – kommen Sie einfach mit Ihrem Smartphone, Tablet oder Computer vorbei, eine Anmeldung brauchen Sie dafür nicht. Ab dem 26. Januar 2027 starten wir zusätzlich einen Tablet-Kurs für Anfänger, in dem wir über zehn Termine hinweg die Grundlagen zeigen: Wie Sie das Gerät bedienen, wie Sie sich im Internet sicher bewegen und wie Sie sich vor Betrug schützen. Ansprechpartnerin vor Ort ist Birgit Wencelides, bei ihr melden Sie sich auch für den Kurs an. Beide Angebote sind kostenlos und finden in kleiner Runde statt.
+In der SG Marßel treffen wir uns zweimal im Monat zur offenen Sprechstunde – kommen Sie einfach mit Ihrem Smartphone, Tablet oder Computer vorbei, eine Anmeldung brauchen Sie dafür nicht. Ab dem 26. Januar 2027 starten wir zusätzlich einen iPad-Kurs für Anfänger, in dem wir über zehn Termine hinweg die Grundlagen zeigen: Wie Sie das Gerät bedienen, wie Sie sich im Internet sicher bewegen und wie Sie sich vor Betrug schützen. Ansprechpartnerin vor Ort ist Birgit Wencelides, bei ihr melden Sie sich auch für den Kurs an. Das iPad stellen wir Ihnen für die Dauer des Kurses kostenlos zur Verfügung. Beide Angebote sind kostenlos und finden in kleiner Runde statt.
 
 ## Wann und wo
 

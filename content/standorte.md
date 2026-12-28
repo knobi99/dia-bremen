@@ -60,7 +60,7 @@ leaflet: true
 />}}
 {{< standort-venue
     typ="Kurs"
-    ort="Tablet-Kurs, SG Marßel"
+    ort="iPad-Kurs, SG Marßel"
     zeiten="Ab 26. Januar 2027 · Dienstags 15:30–17:30 Uhr"
     kontakt="Birgit Wencelides · 0157 73860418"
 />}}
